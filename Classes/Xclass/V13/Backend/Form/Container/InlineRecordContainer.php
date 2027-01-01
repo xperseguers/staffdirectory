@@ -34,7 +34,7 @@ use TYPO3\CMS\Core\Utility\MathUtility;
  *
  * @category    XCLASS
  * @author      Xavier Perseguers <xavier@causal.ch>
- * @copyright   2025-2026 Causal Sàrl
+ * @copyright   2025-2027 Causal Sàrl
  * @license     https://www.gnu.org/licenses/lgpl.html GNU Lesser General Public License, version 3 or later
  */
 class InlineRecordContainer extends AbstractContainer
